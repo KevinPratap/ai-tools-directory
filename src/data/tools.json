@@ -31035,11 +31035,40 @@
       ],
       "added": "Sep 2026",
       "alternatives": 0
+    },
+    {
+      "slug": "health-vietnam",
+      "name": "Health Vietnam",
+      "subtitle": "Multilingual public-health calculators, agent skills, and remote MCP server",
+      "pricing": "Free",
+      "category": "Healthcare",
+      "description": "Health Vietnam is a Free Healthcare resource. It provides 16 browser-private WHO Asia-Pacific clinical and nutrition calculators (41 web tools total), 5 reusable CC-BY-4.0 SKILL.md agent packages, and a zero-auth read-only Remote MCP endpoint (37 APIs) across 15 languages for informational research.",
+      "full_description": "Health Vietnam is an open-access multilingual public-health platform built for informational research and patient education. It combines browser-private clinical and nutrition calculators (including WHO Asia-Pacific BMI, renal eGFR, BMR/TDEE, HOMA-IR, and maternal screeners), five installable SKILL.md agent skill packages, and a stateless read-only Remote MCP server (https://healthvietnam.com/mcp) covering 37 JSON endpoints across 15 languages. It is informational and non-diagnostic.",
+      "url": "https://github.com/healthvietnam/healthvietnam.com",
+      "tags": [
+        "healthcare",
+        "medical",
+        "nutrition",
+        "clinical",
+        "public_health",
+        "mcp",
+        "agent_skills",
+        "vietnam",
+        "multilingual",
+        "free"
+      ],
+      "professions": [
+        "Healthcare Professionals",
+        "Researchers",
+        "Students"
+      ],
+      "added": "Dec 2026",
+      "alternatives": 0
     }
   ],
   "categories": [],
   "meta": {
-    "total_tools": 1237,
+    "total_tools": 1238,
     "total_categories": 0,
     "source": "bestofai.io"
   }
